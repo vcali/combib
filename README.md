@@ -1,6 +1,6 @@
 # shellshelf
 
-`shellshelf` is a CLI, localhost web interface, and bundled Codex skill for storing, searching, and sharing reusable shell commands across personal shelves and team repositories, with optional private-repo sync for your own shelves across machines and a web workbench for running stored `curl` commands and inspecting responses.
+`shellshelf` is a CLI, localhost web interface, and bundled Codex skill for storing (skill currently in Alpha, not recommended for Production usage), searching, and sharing reusable shell commands across personal shelves and team repositories, with optional private-repo sync for your own shelves across machines and a web workbench for running stored `curl` commands and inspecting responses.
 
 The name is meant to evoke a shelf of reusable shell commands without borrowing software-library terminology.
 
